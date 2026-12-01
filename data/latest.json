@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:37:16.661779+00:00",
-  "as_of": "2026-11-30",
+  "generated_at": "2026-12-01T09:51:38.966846+00:00",
+  "as_of": "2026-12-01",
   "cio": {
     "status": "partial",
     "summary": "모든 에이전트가 실행됐지만 일부 데이터가 빠져 최종 판단은 제한적입니다.",
     "missing_data": [
+      "cosmetics_exports",
       "krx_investor_flow_current_session",
       "krx_investor_flow_history",
       "market_wide_fundamentals",
+      "semiconductor_exports",
       "shipping_rates"
     ]
   },
@@ -16,16 +18,16 @@
     {
       "company": "셀트리온",
       "stock_code": "068270",
-      "close": 221000,
-      "return_20d_pct": 14.84375,
-      "return_60d_pct": 17.28723404255319,
-      "volatility_20d_pct": 47.76522206361401,
-      "distance_to_52w_high_pct": -6.830987965867341,
-      "price_to_book": 2.9369,
-      "official_change_pct": 2.55,
-      "market_cap": 51300550769000,
+      "close": 221500,
+      "return_20d_pct": 17.16692996313849,
+      "return_60d_pct": 19.431025228126675,
+      "volatility_20d_pct": 47.215318711498405,
+      "distance_to_52w_high_pct": -5.985917561929632,
+      "price_to_book": 2.9435,
+      "official_change_pct": 0.23,
+      "market_cap": 51416615363500,
       "research_priority": "A - 즉시 리서치",
-      "why_now": "20일 상승, 60일 상승, 최근 뉴스 29건, 영업이익 전년비 증가, DART 대규모기업집단현황공시[분기별공시(개별회사용)]",
+      "why_now": "20일 상승, 60일 상승, 최근 뉴스 10건, 영업이익 전년비 증가, DART 대규모기업집단현황공시[분기별공시(개별회사용)]",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
@@ -35,95 +37,135 @@
     {
       "company": "카카오",
       "stock_code": "035720",
-      "close": 31050,
-      "return_20d_pct": 3.703703703703698,
-      "return_60d_pct": -15.616438356164386,
-      "volatility_20d_pct": 53.839685092656396,
-      "distance_to_52w_high_pct": -51.72413793103448,
-      "price_to_book": 0.9172,
-      "official_change_pct": 2.81,
-      "market_cap": 13755165835500,
+      "close": 31500,
+      "return_20d_pct": 7.638888888888884,
+      "return_60d_pct": -11.680911680911677,
+      "volatility_20d_pct": 52.93627297062075,
+      "distance_to_52w_high_pct": -51.410658307210035,
+      "price_to_book": 0.9305,
+      "official_change_pct": 1.45,
+      "market_cap": 13954516065000,
       "research_priority": "B - 관찰",
-      "why_now": "20일 상승, 최근 뉴스 9건, 영업이익 전년비 증가, DART [기재정정]주식소각결정",
+      "why_now": "20일 상승, 최근 뉴스 21건, 영업이익 전년비 증가, DART 특수관계인과의내부거래",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
-      "latest_disclosure": "[기재정정]주식소각결정",
-      "latest_disclosure_date": "20261127"
+      "latest_disclosure": "특수관계인과의내부거래",
+      "latest_disclosure_date": "20261130"
+    },
+    {
+      "company": "현대차",
+      "stock_code": "005380",
+      "close": 282000,
+      "return_20d_pct": 0.9009009009008917,
+      "return_60d_pct": -25.92592592592593,
+      "volatility_20d_pct": 60.0367903104949,
+      "distance_to_52w_high_pct": -62.66666666666667,
+      "price_to_book": 0.4455,
+      "official_change_pct": 4.83,
+      "market_cap": 57377550744000,
+      "research_priority": "B - 관찰",
+      "why_now": "20일 상승, 최근 뉴스 19건, DART 영업(잠정)실적(공정공시)",
+      "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
+      "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
+      "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
+      "latest_disclosure": "영업(잠정)실적(공정공시)",
+      "latest_disclosure_date": "20261201"
+    },
+    {
+      "company": "포스코홀딩스",
+      "stock_code": "005490",
+      "close": 259500,
+      "return_20d_pct": -2.06378986866792,
+      "return_60d_pct": -20.90909090909091,
+      "volatility_20d_pct": 41.83744247657654,
+      "distance_to_52w_high_pct": -51.21495327102803,
+      "price_to_book": 0.3188,
+      "official_change_pct": 0.39,
+      "market_cap": 20563176256500,
+      "research_priority": "C - 화면 신호만",
+      "why_now": "최근 뉴스 42건, 영업이익 전년비 증가, DART 주요사항보고서(자기주식취득결정)",
+      "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
+      "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
+      "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
+      "latest_disclosure": "주요사항보고서(자기주식취득결정)",
+      "latest_disclosure_date": "20261201"
     },
     {
       "company": "한화에어로스페이스",
       "stock_code": "012450",
-      "close": 663000,
-      "return_20d_pct": -8.513513513513516,
-      "return_60d_pct": -36.01134215500945,
-      "volatility_20d_pct": 58.53341063271873,
-      "distance_to_52w_high_pct": -55.95315549772284,
-      "price_to_book": 1.7798,
-      "official_change_pct": 5.74,
-      "market_cap": 34186534863000,
+      "close": 679000,
+      "return_20d_pct": -6.891891891891888,
+      "return_60d_pct": -32.78048780487804,
+      "volatility_20d_pct": 59.03846493490394,
+      "distance_to_52w_high_pct": -55.172413793103445,
+      "price_to_book": 1.8228,
+      "official_change_pct": 2.41,
+      "market_cap": 35011549279000,
       "research_priority": "C - 화면 신호만",
-      "why_now": "최근 뉴스 5건, 영업이익 전년비 증가, DART [기재정정]단일판매ㆍ공급계약체결",
+      "why_now": "최근 뉴스 6건, 영업이익 전년비 증가, DART [기재정정]생산중단",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
-      "latest_disclosure": "[기재정정]단일판매ㆍ공급계약체결",
-      "latest_disclosure_date": "20261127"
-    },
-    {
-      "company": "두산에너빌리티",
-      "stock_code": "034020",
-      "close": 43900,
-      "return_20d_pct": -17.324955116696593,
-      "return_60d_pct": -43.42751842751843,
-      "volatility_20d_pct": 82.59622221550792,
-      "distance_to_52w_high_pct": -66.23900293255132,
-      "price_to_book": 2.4483,
-      "official_change_pct": 8.4,
-      "market_cap": 28120634309400,
-      "research_priority": "C - 화면 신호만",
-      "why_now": "최근 뉴스 23건, 영업이익 전년비 증가, DART 주식등의대량보유상황보고서(일반)",
-      "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
-      "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
-      "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
-      "latest_disclosure": "주식등의대량보유상황보고서(일반)",
-      "latest_disclosure_date": "20261120"
-    },
-    {
-      "company": "삼성전자",
-      "stock_code": "005930",
-      "close": 179100,
-      "return_20d_pct": -19.432314410480345,
-      "return_60d_pct": -29.31034482758621,
-      "volatility_20d_pct": 71.18971865778343,
-      "distance_to_52w_high_pct": -49.10344827586207,
-      "price_to_book": 1.705,
-      "official_change_pct": 4.55,
-      "market_cap": 1047068498692800,
-      "research_priority": "C - 화면 신호만",
-      "why_now": "최근 뉴스 30건, 영업이익 전년비 증가, DART 임원ㆍ주요주주특정증권등소유상황보고서",
-      "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
-      "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
-      "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
-      "latest_disclosure": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "latest_disclosure_date": "20261130"
+      "latest_disclosure": "[기재정정]생산중단",
+      "latest_disclosure_date": "20261201"
     }
   ],
   "market_candidates": [
     {
+      "company": "썸에이지",
+      "stock_code": "208640",
+      "market": "KOSDAQ",
+      "date": "20261130",
+      "close": 2475.0,
+      "return_5d_pct": 97.8417,
+      "return_20d_pct": 299.8384,
+      "trade_value": 2649219986.0,
+      "average_trade_value_5d": 1243910852,
+      "market_cap": 34461961875.0,
+      "liquidity_grade": "C",
+      "security_note": null,
+      "why_now": "20일 +299.8% · 5일 평균 거래대금 +12억원",
+      "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
+      "signals": [
+        "KRX 전 종목 20일 상승",
+        "최근 거래대금 10억원 이상"
+      ]
+    },
+    {
+      "company": "타임X AI",
+      "stock_code": "304840",
+      "market": "KOSDAQ",
+      "date": "20261130",
+      "close": 2115.0,
+      "return_5d_pct": 33.1864,
+      "return_20d_pct": 277.0053,
+      "trade_value": 5423807300.0,
+      "average_trade_value_5d": 8902145941,
+      "market_cap": 26536989600.0,
+      "liquidity_grade": "C",
+      "security_note": null,
+      "why_now": "20일 +277.0% · 5일 평균 거래대금 +89억원",
+      "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
+      "signals": [
+        "KRX 전 종목 20일 상승",
+        "최근 거래대금 10억원 이상"
+      ]
+    },
+    {
       "company": "한진칼우",
       "stock_code": "18064K",
       "market": "KOSPI",
-      "date": "20261127",
-      "close": 111800.0,
-      "return_5d_pct": 12.1364,
-      "return_20d_pct": 325.0951,
-      "trade_value": 60957591650.0,
-      "average_trade_value_5d": 91485465330,
-      "market_cap": 59287204600.0,
+      "date": "20261130",
+      "close": 111400.0,
+      "return_5d_pct": 35.0303,
+      "return_20d_pct": 271.3333,
+      "trade_value": 41778012800.0,
+      "average_trade_value_5d": 84380167580,
+      "market_cap": 59075085800.0,
       "liquidity_grade": "B",
       "security_note": "우선주·종류주",
-      "why_now": "20일 +325.1% · 5일 평균 거래대금 +915억원",
+      "why_now": "20일 +271.3% · 5일 평균 거래대금 +844억원",
       "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
       "signals": [
         "KRX 전 종목 20일 상승",
@@ -132,59 +174,19 @@
       ]
     },
     {
-      "company": "타임X AI",
-      "stock_code": "304840",
-      "market": "KOSDAQ",
-      "date": "20261127",
-      "close": 2050.0,
-      "return_5d_pct": 29.256,
-      "return_20d_pct": 265.4189,
-      "trade_value": 23159372781.0,
-      "average_trade_value_5d": 10008835389,
-      "market_cap": 25721432000.0,
-      "liquidity_grade": "C",
-      "security_note": null,
-      "why_now": "20일 +265.4% · 5일 평균 거래대금 +100억원",
-      "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
-      "signals": [
-        "KRX 전 종목 20일 상승",
-        "최근 거래대금 10억원 이상"
-      ]
-    },
-    {
-      "company": "썸에이지",
-      "stock_code": "208640",
-      "market": "KOSDAQ",
-      "date": "20261127",
-      "close": 1905.0,
-      "return_5d_pct": 49.2947,
-      "return_20d_pct": 198.5893,
-      "trade_value": 1395791868.0,
-      "average_trade_value_5d": 1006597219,
-      "market_cap": 26525267625.0,
-      "liquidity_grade": "C",
-      "security_note": null,
-      "why_now": "20일 +198.6% · 5일 평균 거래대금 +10억원",
-      "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
-      "signals": [
-        "KRX 전 종목 20일 상승",
-        "최근 거래대금 10억원 이상"
-      ]
-    },
-    {
       "company": "한진칼",
       "stock_code": "180640",
       "market": "KOSPI",
-      "date": "20261127",
-      "close": 252500.0,
-      "return_5d_pct": 6.9915,
-      "return_20d_pct": 103.7934,
-      "trade_value": 71677760750.0,
-      "average_trade_value_5d": 75542844700,
-      "market_cap": 16857474437500.0,
+      "date": "20261130",
+      "close": 275500.0,
+      "return_5d_pct": 25.5125,
+      "return_20d_pct": 104.3769,
+      "trade_value": 82198662500.0,
+      "average_trade_value_5d": 75443457150,
+      "market_cap": 18393006762500.0,
       "liquidity_grade": "A",
       "security_note": null,
-      "why_now": "20일 +103.8% · 5일 평균 거래대금 +755억원",
+      "why_now": "20일 +104.4% · 5일 평균 거래대금 +754억원",
       "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
       "signals": [
         "KRX 전 종목 20일 상승",
@@ -195,16 +197,16 @@
       "company": "심텍홀딩스",
       "stock_code": "036710",
       "market": "KOSDAQ",
-      "date": "20261127",
-      "close": 6810.0,
-      "return_5d_pct": 20.1058,
-      "return_20d_pct": 98.2533,
-      "trade_value": 11970299800.0,
-      "average_trade_value_5d": 13678703332,
-      "market_cap": 359757004740.0,
+      "date": "20261130",
+      "close": 6980.0,
+      "return_5d_pct": 20.1377,
+      "return_20d_pct": 92.8177,
+      "trade_value": 9803761535.0,
+      "average_trade_value_5d": 12890857275,
+      "market_cap": 368737722920.0,
       "liquidity_grade": "A",
       "security_note": null,
-      "why_now": "20일 +98.3% · 5일 평균 거래대금 +137억원",
+      "why_now": "20일 +92.8% · 5일 평균 거래대금 +129억원",
       "first_rejection": "20일 수익률이 0% 아래로 꺾이거나 5일 평균 거래대금이 10억원 아래로 감소하면 제외",
       "signals": [
         "KRX 전 종목 20일 상승",
@@ -227,20 +229,20 @@
     },
     {
       "indicator": "DEXKOUS",
-      "date": "2026-11-20",
-      "value": 1342.41,
+      "date": "2026-11-23",
+      "value": 1343.12,
       "unit": "KRW/USD"
     },
     {
       "indicator": "DGS10",
-      "date": "2026-11-25",
-      "value": 4.85,
+      "date": "2026-11-27",
+      "value": 4.94,
       "unit": "%"
     },
     {
       "indicator": "DGS2",
-      "date": "2026-11-25",
-      "value": 4.61,
+      "date": "2026-11-27",
+      "value": 4.69,
       "unit": "%"
     },
     {
@@ -257,20 +259,20 @@
     },
     {
       "indicator": "SOFR",
-      "date": "2026-11-25",
-      "value": 3.95,
+      "date": "2026-11-27",
+      "value": 3.98,
       "unit": "%"
     },
     {
       "indicator": "T10Y2Y",
-      "date": "2026-11-27",
-      "value": 0.25,
+      "date": "2026-11-30",
+      "value": 0.19,
       "unit": "%p"
     },
     {
       "indicator": "VIXCLS",
-      "date": "2026-11-26",
-      "value": 26.8,
+      "date": "2026-11-27",
+      "value": 23.81,
       "unit": "index"
     }
   ],
@@ -283,7 +285,7 @@
       "period": "2026-10",
       "purity": "high",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 17958968289.0,
       "export_weight_kg": 224765.0,
       "unit_value_usd_per_kg": 79901.0891,
@@ -300,7 +302,7 @@
       "period": "2026-10",
       "purity": "medium",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 2970753697.0,
       "export_weight_kg": 29893.0,
       "unit_value_usd_per_kg": 99379.5771,
@@ -317,7 +319,7 @@
       "period": "2026-10",
       "purity": "medium",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 1154893360.0,
       "export_weight_kg": 33448317.0,
       "unit_value_usd_per_kg": 34.5277,
@@ -334,7 +336,7 @@
       "period": "2026-10",
       "purity": "low",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 555143855.0,
       "export_weight_kg": 1519845.0,
       "unit_value_usd_per_kg": 365.2635,
@@ -351,7 +353,7 @@
       "period": "2026-10",
       "purity": "high",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 169529640.0,
       "export_weight_kg": 664858.0,
       "unit_value_usd_per_kg": 254.9862,
@@ -365,49 +367,49 @@
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
+      "received_date": "20261201",
       "important_keyword": null
     },
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
-      "important_keyword": null
-    },
-    {
-      "corp_name": "삼성전자",
-      "report_name": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-      "received_date": "20261130",
+      "received_date": "20261201",
       "important_keyword": null
     },
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
+      "received_date": "20261201",
       "important_keyword": null
     },
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
+      "received_date": "20261201",
       "important_keyword": null
     },
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
+      "received_date": "20261201",
       "important_keyword": null
     },
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
+      "received_date": "20261201",
       "important_keyword": null
     },
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261130",
+      "received_date": "20261201",
+      "important_keyword": null
+    },
+    {
+      "corp_name": "삼성전자",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "received_date": "20261201",
       "important_keyword": null
     }
   ],
@@ -2821,12 +2823,12 @@
       "summary": "모든 에이전트가 실행됐지만 일부 데이터가 빠져 최종 판단은 제한적입니다.",
       "verdict": "모든 에이전트가 실행됐지만 일부 데이터가 빠져 최종 판단은 제한적입니다.",
       "what_changed": [
-        "supply: KRX 2026-11-27 거래 확인, 최신 수급은 2026-11-23 기준.",
+        "supply: KRX 2026-11-30 거래 확인, 최신 수급은 2026-11-23 기준.",
         "industry: 규격별 DRAM 현물가와 품목별 수출을 대조해 업황 판단 근거를 확인합니다.",
         "market_highs: 신고가 근접은 후보 탐색 신호일 뿐, 수급·실적 확인 전에는 추격하지 않습니다.",
         "news_disclosure: 뉴스 개수가 아니라 공시 원문에서 이익·현금흐름·지배구조 변화가 있는지 확인합니다.",
         "company_analysis: 가격·실적·밸류에이션을 한 화면에서 비교하되, 빈 값은 추정하지 않습니다.",
-        "stock_ideas: 오늘의 리서치 순서는 셀트리온 → 카카오 → 한화에어로스페이스입니다."
+        "stock_ideas: 오늘의 리서치 순서는 셀트리온 → 카카오 → 현대차입니다."
       ],
       "confirm": [
         "수급·공시·실적·가격이 같은 방향인 후보만 승격"
@@ -2835,15 +2837,23 @@
         "필수 원본 누락 또는 에이전트 간 기준일 상충 시 최종 판단 보류"
       ],
       "action_required": [
+        "관세청 DRAM/HBM·NAND/Flash·PCB/기판·MLCC의 같은 월 자료를 품목별 재조회 · 필요한 경우 TRASS CSV 사용",
+        "관세청에서 화장품(HS 3304) 최신 월 전 세계 수출 재조회 · 필요 시 동일 범위의 TRASS 품목통계 사용",
         "SCFI·Freightos 등 사용 허가된 운임 내보내기 파일 또는 API 연결 필요",
         "키움 실행기의 최신 거래일 실행 기록을 확인 · 해당 거래일 원본을 확보할 때까지 최신 후보에서 수급 가점 보류",
         "키움 장 마감 수급을 거래일별로 저장 · 5·20일 누적은 해당 기간 수집이 완료되면 표시",
-        "전 종목 재무 원본이 확보될 때까지 관심종목 분석만 유지"
+        "전 종목 재무 원본이 확보될 때까지 관심종목 분석만 유지",
+        "2026-11 전 세계 수출 재조회 · DRAM (HS 8542321010)",
+        "2026-11 전 세계 수출 재조회 · 플래시 메모리(NAND/NOR) (HS 8542321030)",
+        "2026-11 전 세계 수출 재조회 · 인쇄회로기판(기판 프록시) (HS 8534002000,8534009000)",
+        "2026-11 전 세계 수출 재조회 · MLCC (HS 8532240000)"
       ],
       "missing_data": [
+        "cosmetics_exports",
         "krx_investor_flow_current_session",
         "krx_investor_flow_history",
         "market_wide_fundamentals",
+        "semiconductor_exports",
         "shipping_rates"
       ]
     },
@@ -2851,10 +2861,10 @@
       "agent": "supply",
       "status": "partial",
       "as_of": "2026-11-23",
-      "summary": "KRX 2026-11-27 거래 확인, 최신 수급은 2026-11-23 기준. 투자주체별 시가총액 대비 순매수 순위를 계산했습니다. 최근 최대 20거래일 중 수급 관측 2일. 5·20일 누적은 해당 기간 데이터가 모두 있는 종목에만 표시합니다.",
-      "verdict": "KRX 2026-11-27 거래 확인, 최신 수급은 2026-11-23 기준.",
+      "summary": "KRX 2026-11-30 거래 확인, 최신 수급은 2026-11-23 기준. 투자주체별 시가총액 대비 순매수 순위를 계산했습니다. 최근 최대 20거래일 중 수급 관측 2일. 5·20일 누적은 해당 기간 데이터가 모두 있는 종목에만 표시합니다.",
+      "verdict": "KRX 2026-11-30 거래 확인, 최신 수급은 2026-11-23 기준.",
       "what_changed": [
-        "KRX 2026-11-27 거래 확인, 최신 수급은 2026-11-23 기준.",
+        "KRX 2026-11-30 거래 확인, 최신 수급은 2026-11-23 기준.",
         "bank 1위 맥쿼리인프라 · 시총 대비 0.0399%",
         "financial_investment 1위 에스텍 · 시총 대비 1.0229%",
         "foreign 1위 마이크로컨텍솔 · 시총 대비 1.8381%",
@@ -2880,11 +2890,11 @@
     {
       "agent": "industry",
       "status": "partial",
-      "as_of": "2026-11-27",
-      "summary": "원유(DataHub EIA 미러)와 거시 지표 8개, 품목·국가별 수출 5개, DRAM 현물 7개 규격(2026-11-27)를 확인했습니다. 2026-10 전 세계 수출은 핵심 4/4품목 확인. 화장품(HS 3304) 전 세계 수출 확인.",
+      "as_of": "2026-12-01",
+      "summary": "원유(DataHub EIA 미러)와 거시 지표 8개, 품목·국가별 수출 5개, DRAM 현물 7개 규격(2026-12-01)를 확인했습니다. 2026-11 전 세계 수출은 핵심 0/4품목 확인. 수신 대기 DRAM·플래시 메모리(NAND/NOR)·인쇄회로기판(기판 프록시)·MLCC.",
       "verdict": "규격별 DRAM 현물가와 품목별 수출을 대조해 업황 판단 근거를 확인합니다.",
       "what_changed": [
-        "DRAM 현물 · DDR5 16Gb $60.333/칩 (2026-11-27) 2026-11-20 대비 -0.6% · DDR4 16Gb $76.625/칩 (2026-11-27) 2026-11-20 대비 -2.5%",
+        "DRAM 현물 · DDR5 16Gb $59.767/칩 (2026-12-01) 2026-11-24 대비 -1.8% · DDR4 16Gb $75.875/칩 (2026-12-01) 2026-11-24 대비 -3.2%",
         "2026-10 · DRAM · world · 수출 $17,959m",
         "2026-10 · 플래시 메모리(NAND/NOR) · world · 수출 $2,971m",
         "2026-10 · 화장품(HS 3304) · world · 수출 $1,155m",
@@ -2899,15 +2909,22 @@
       "kill": [
         "반도체 전체 합계 하나로 DRAM·NAND·기판·MLCC를 같은 사이클로 해석하지 않음"
       ],
-      "action_required": [],
+      "action_required": [
+        "2026-11 전 세계 수출 재조회 · DRAM (HS 8542321010)",
+        "2026-11 전 세계 수출 재조회 · 플래시 메모리(NAND/NOR) (HS 8542321030)",
+        "2026-11 전 세계 수출 재조회 · 인쇄회로기판(기판 프록시) (HS 8534002000,8534009000)",
+        "2026-11 전 세계 수출 재조회 · MLCC (HS 8532240000)"
+      ],
       "missing_data": [
+        "semiconductor_exports",
+        "cosmetics_exports",
         "shipping_rates"
       ]
     },
     {
       "agent": "market_highs",
       "status": "pass",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "summary": "17개 지수·종목의 최신 가격과 52주 신고가 근접 여부를 계산했습니다.",
       "verdict": "신고가 근접은 후보 탐색 신호일 뿐, 수급·실적 확인 전에는 추격하지 않습니다.",
       "what_changed": [],
@@ -2923,13 +2940,13 @@
     {
       "agent": "news_disclosure",
       "status": "pass",
-      "as_of": "20261130",
+      "as_of": "20261201",
       "summary": "관심종목 공시·뉴스 70건을 확인했습니다. 현재는 제목 기반 분류입니다.",
       "verdict": "뉴스 개수가 아니라 공시 원문에서 이익·현금흐름·지배구조 변화가 있는지 확인합니다.",
       "what_changed": [
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
-        "삼성전자: 대규모기업집단현황공시[분기별공시(대표회사용)]",
+        "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서"
       ],
@@ -2945,15 +2962,15 @@
     {
       "agent": "company_analysis",
       "status": "pass",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "summary": "관심기업 12개의 가격 지표, KRX 공식 종가 12건, DART 주요 재무계정 72건, 공식 원본 결합 밸류에이션 12건을 분석했습니다.",
       "verdict": "가격·실적·밸류에이션을 한 화면에서 비교하되, 빈 값은 추정하지 않습니다.",
       "what_changed": [
-        "SK하이닉스 · 20일 -19.6% · 52주 고점 대비 -59.5%",
-        "현대차 · 20일 -3.5% · 52주 고점 대비 -63.1%",
-        "포스코홀딩스 · 20일 -8.0% · 52주 고점 대비 -51.3%",
-        "삼성전자 · 20일 -19.4% · 52주 고점 대비 -49.1%",
-        "S-Oil · 20일 -23.6% · 52주 고점 대비 -41.8%"
+        "SK하이닉스 · 20일 -9.9% · 52주 고점 대비 -56.8%",
+        "현대차 · 20일 +0.9% · 52주 고점 대비 -62.7%",
+        "포스코홀딩스 · 20일 -2.1% · 52주 고점 대비 -51.2%",
+        "삼성전자 · 20일 -12.0% · 52주 고점 대비 -46.7%",
+        "S-Oil · 20일 -10.0% · 52주 고점 대비 -39.5%"
       ],
       "confirm": [
         "실적 개선이 일회성인지 본업 성장인지 공시 원문에서 확인"
@@ -2967,13 +2984,13 @@
     {
       "agent": "stock_ideas",
       "status": "partial",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "summary": "관심종목 후보 5개와 KRX 전 종목 20일 모멘텀 후보 5개를 선별했습니다. 매수 추천은 아닙니다.",
-      "verdict": "오늘의 리서치 순서는 셀트리온 → 카카오 → 한화에어로스페이스입니다.",
+      "verdict": "오늘의 리서치 순서는 셀트리온 → 카카오 → 현대차입니다.",
       "what_changed": [
-        "셀트리온 · WHY 20일 상승, 60일 상승, 최근 뉴스 29건, 영업이익 전년비 증가, DART 대규모기업집단현황공시[분기별공시(개별회사용)] · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
-        "카카오 · WHY 20일 상승, 최근 뉴스 9건, 영업이익 전년비 증가, DART [기재정정]주식소각결정 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
-        "한화에어로스페이스 · WHY 최근 뉴스 5건, 영업이익 전년비 증가, DART [기재정정]단일판매ㆍ공급계약체결 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락"
+        "셀트리온 · WHY 20일 상승, 60일 상승, 최근 뉴스 10건, 영업이익 전년비 증가, DART 대규모기업집단현황공시[분기별공시(개별회사용)] · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
+        "카카오 · WHY 20일 상승, 최근 뉴스 21건, 영업이익 전년비 증가, DART 특수관계인과의내부거래 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
+        "현대차 · WHY 20일 상승, 최근 뉴스 19건, DART 영업(잠정)실적(공정공시) · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락"
       ],
       "confirm": [
         "수급·공시·실적·가격 중 최소 세 가지가 같은 방향인지 확인"
