@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:37:38.279502+00:00",
+  "generated_at": "2027-01-01T01:52:16.994465+00:00",
   "as_of": "2026-12-31",
   "cio": {
     "status": "partial",
     "summary": "모든 에이전트가 실행됐지만 일부 데이터가 빠져 최종 판단은 제한적입니다.",
     "missing_data": [
+      "cosmetics_exports",
       "krx_investor_flow_current_session",
       "krx_investor_flow_history",
       "market_wide_fundamentals",
+      "semiconductor_exports",
       "shipping_rates"
     ]
   },
@@ -25,12 +27,12 @@
       "official_change_pct": 3.56,
       "market_cap": 53970036442500,
       "research_priority": "A - 즉시 리서치",
-      "why_now": "20일 상승, 60일 상승, 52주 고점 5% 이내, 최근 뉴스 15건, 영업이익 전년비 증가, DART 임원ㆍ주요주주특정증권등소유상황보고서",
+      "why_now": "20일 상승, 60일 상승, 52주 고점 5% 이내, 최근 뉴스 27건, 영업이익 전년비 증가, DART 임원ㆍ주요주주특정증권등소유상황보고서",
       "first_rejection": "20일 모멘텀이 음수로 전환되고 다음 공시에서 영업이익 개선이 확인되지 않으면 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
       "latest_disclosure": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "latest_disclosure_date": "20261218"
+      "latest_disclosure_date": "20261231"
     },
     {
       "company": "두산에너빌리티",
@@ -44,7 +46,7 @@
       "official_change_pct": -0.18,
       "market_cap": 35743311946800,
       "research_priority": "B - 관찰",
-      "why_now": "20일 상승, 최근 뉴스 3건, 영업이익 전년비 증가, DART 단일판매ㆍ공급계약체결",
+      "why_now": "20일 상승, 최근 뉴스 6건, 영업이익 전년비 증가, DART 단일판매ㆍ공급계약체결",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
@@ -63,7 +65,7 @@
       "official_change_pct": 3.54,
       "market_cap": 23178146647500,
       "research_priority": "B - 관찰",
-      "why_now": "20일 상승, 최근 뉴스 15건, 영업이익 전년비 증가, DART 자기주식취득결과보고서",
+      "why_now": "20일 상승, 최근 뉴스 2건, 영업이익 전년비 증가, DART 자기주식취득결과보고서",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
@@ -82,7 +84,7 @@
       "official_change_pct": -3.22,
       "market_cap": 38775677552000,
       "research_priority": "B - 관찰",
-      "why_now": "20일 상승, 최근 뉴스 20건, 영업이익 전년비 증가, DART [기재정정]단일판매ㆍ공급계약체결",
+      "why_now": "20일 상승, 최근 뉴스 26건, 영업이익 전년비 증가, DART [기재정정]단일판매ㆍ공급계약체결",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
@@ -101,7 +103,7 @@
       "official_change_pct": 0.8,
       "market_cap": 13843723916400,
       "research_priority": "B - 관찰",
-      "why_now": "20일 상승, 최근 뉴스 16건, 영업이익 전년비 증가, DART 회사분할결정(종속회사의주요경영사항)",
+      "why_now": "20일 상승, 최근 뉴스 37건, 영업이익 전년비 증가, DART 회사분할결정(종속회사의주요경영사항)",
       "first_rejection": "20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
       "investable_if": "공시 원문에서 이익 개선의 질을 확인하고, KRX 20일 이력과 투자주체 수급이 같은 방향을 지지할 때",
       "kill_conditions": "가격 모멘텀 반전 또는 다음 공식 실적에서 이익 개선 근거 소멸",
@@ -214,14 +216,14 @@
   "indicators": [
     {
       "indicator": "BRENT",
-      "date": "2026-12-22",
-      "value": 93.05,
+      "date": "2026-12-29",
+      "value": 88.09,
       "unit": "USD/barrel"
     },
     {
       "indicator": "WTI",
-      "date": "2026-12-22",
-      "value": 86.64,
+      "date": "2026-12-29",
+      "value": 80.9,
       "unit": "USD/barrel"
     },
     {
@@ -232,14 +234,14 @@
     },
     {
       "indicator": "DGS10",
-      "date": "2026-12-29",
-      "value": 5.07,
+      "date": "2026-12-30",
+      "value": 5.06,
       "unit": "%"
     },
     {
       "indicator": "DGS2",
-      "date": "2026-12-29",
-      "value": 4.85,
+      "date": "2026-12-30",
+      "value": 4.83,
       "unit": "%"
     },
     {
@@ -256,20 +258,20 @@
     },
     {
       "indicator": "SOFR",
-      "date": "2026-12-29",
-      "value": 4.21,
+      "date": "2026-12-30",
+      "value": 4.2,
       "unit": "%"
     },
     {
       "indicator": "T10Y2Y",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "value": 0.23,
       "unit": "%p"
     },
     {
       "indicator": "VIXCLS",
-      "date": "2026-12-29",
-      "value": 15.55,
+      "date": "2026-12-30",
+      "value": 16.82,
       "unit": "index"
     }
   ],
@@ -282,7 +284,7 @@
       "period": "2026-11",
       "purity": "high",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 21802446026.0,
       "export_weight_kg": 222895.0,
       "unit_value_usd_per_kg": 97814.8726,
@@ -299,7 +301,7 @@
       "period": "2026-11",
       "purity": "medium",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 3140296286.0,
       "export_weight_kg": 29100.0,
       "unit_value_usd_per_kg": 107913.9617,
@@ -316,7 +318,7 @@
       "period": "2026-11",
       "purity": "medium",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 1169418993.0,
       "export_weight_kg": 32828436.0,
       "unit_value_usd_per_kg": 35.6221,
@@ -333,7 +335,7 @@
       "period": "2026-11",
       "purity": "low",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 545335313.0,
       "export_weight_kg": 1500524.0,
       "unit_value_usd_per_kg": 363.4299,
@@ -350,7 +352,7 @@
       "period": "2026-11",
       "purity": "high",
       "provider": "관세청 · 공공데이터포털",
-      "prior_month": false,
+      "prior_month": true,
       "export_value_usd": 156962022.0,
       "export_weight_kg": 608086.0,
       "unit_value_usd_per_kg": 258.1247,
@@ -370,7 +372,37 @@
     {
       "corp_name": "삼성전자",
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261230",
+      "received_date": "20261231",
+      "important_keyword": null
+    },
+    {
+      "corp_name": "삼성전자",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "received_date": "20261231",
+      "important_keyword": null
+    },
+    {
+      "corp_name": "셀트리온",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "received_date": "20261231",
+      "important_keyword": null
+    },
+    {
+      "corp_name": "셀트리온",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "received_date": "20261231",
+      "important_keyword": null
+    },
+    {
+      "corp_name": "셀트리온",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "received_date": "20261231",
+      "important_keyword": null
+    },
+    {
+      "corp_name": "셀트리온",
+      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "received_date": "20261231",
       "important_keyword": null
     },
     {
@@ -378,36 +410,6 @@
       "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
       "received_date": "20261230",
       "important_keyword": null
-    },
-    {
-      "corp_name": "SK하이닉스",
-      "report_name": "유형자산취득결정              ",
-      "received_date": "20261230",
-      "important_keyword": null
-    },
-    {
-      "corp_name": "SK하이닉스",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261230",
-      "important_keyword": null
-    },
-    {
-      "corp_name": "현대자동차",
-      "report_name": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "received_date": "20261230",
-      "important_keyword": null
-    },
-    {
-      "corp_name": "NAVER",
-      "report_name": "[기재정정]주식교환ㆍ이전결정(종속회사의주요경영사항)              ",
-      "received_date": "20261230",
-      "important_keyword": null
-    },
-    {
-      "corp_name": "POSCO홀딩스",
-      "report_name": "자기주식취득결과보고서",
-      "received_date": "20261230",
-      "important_keyword": "자기주식"
     }
   ],
   "investor_flows": [
@@ -2834,15 +2836,23 @@
         "필수 원본 누락 또는 에이전트 간 기준일 상충 시 최종 판단 보류"
       ],
       "action_required": [
+        "관세청 DRAM/HBM·NAND/Flash·PCB/기판·MLCC의 같은 월 자료를 품목별 재조회 · 필요한 경우 TRASS CSV 사용",
+        "관세청에서 화장품(HS 3304) 최신 월 전 세계 수출 재조회 · 필요 시 동일 범위의 TRASS 품목통계 사용",
         "SCFI·Freightos 등 사용 허가된 운임 내보내기 파일 또는 API 연결 필요",
         "키움 실행기의 최신 거래일 실행 기록을 확인 · 해당 거래일 원본을 확보할 때까지 최신 후보에서 수급 가점 보류",
         "키움 장 마감 수급을 거래일별로 저장 · 5·20일 누적은 해당 기간 수집이 완료되면 표시",
-        "전 종목 재무 원본이 확보될 때까지 관심종목 분석만 유지"
+        "전 종목 재무 원본이 확보될 때까지 관심종목 분석만 유지",
+        "2026-12 전 세계 수출 재조회 · DRAM (HS 8542321010)",
+        "2026-12 전 세계 수출 재조회 · 플래시 메모리(NAND/NOR) (HS 8542321030)",
+        "2026-12 전 세계 수출 재조회 · 인쇄회로기판(기판 프록시) (HS 8534002000,8534009000)",
+        "2026-12 전 세계 수출 재조회 · MLCC (HS 8532240000)"
       ],
       "missing_data": [
+        "cosmetics_exports",
         "krx_investor_flow_current_session",
         "krx_investor_flow_history",
         "market_wide_fundamentals",
+        "semiconductor_exports",
         "shipping_rates"
       ]
     },
@@ -2879,11 +2889,11 @@
     {
       "agent": "industry",
       "status": "partial",
-      "as_of": "2026-12-30",
-      "summary": "원유(DataHub EIA 미러)와 거시 지표 8개, 품목·국가별 수출 5개, DRAM 현물 7개 규격(2026-12-30)를 확인했습니다. 2026-11 전 세계 수출은 핵심 4/4품목 확인. 화장품(HS 3304) 전 세계 수출 확인.",
+      "as_of": "2026-12-31",
+      "summary": "원유(DataHub EIA 미러)와 거시 지표 8개, 품목·국가별 수출 5개, DRAM 현물 7개 규격(2026-12-31)를 확인했습니다. 2026-12 전 세계 수출은 핵심 0/4품목 확인. 수신 대기 DRAM·플래시 메모리(NAND/NOR)·인쇄회로기판(기판 프록시)·MLCC.",
       "verdict": "규격별 DRAM 현물가와 품목별 수출을 대조해 업황 판단 근거를 확인합니다.",
       "what_changed": [
-        "DRAM 현물 · DDR5 16Gb $48.398/칩 (2026-12-30) 2026-12-23 대비 -2.2% · DDR4 16Gb $61.750/칩 (2026-12-30) 2026-12-23 대비 -5.7%",
+        "DRAM 현물 · DDR5 16Gb $47.729/칩 (2026-12-31) 2026-12-24 대비 -2.9% · DDR4 16Gb $60.625/칩 (2026-12-31) 2026-12-24 대비 -6.6%",
         "2026-11 · DRAM · world · 수출 $21,802m",
         "2026-11 · 플래시 메모리(NAND/NOR) · world · 수출 $3,140m",
         "2026-11 · 화장품(HS 3304) · world · 수출 $1,169m",
@@ -2898,8 +2908,15 @@
       "kill": [
         "반도체 전체 합계 하나로 DRAM·NAND·기판·MLCC를 같은 사이클로 해석하지 않음"
       ],
-      "action_required": [],
+      "action_required": [
+        "2026-12 전 세계 수출 재조회 · DRAM (HS 8542321010)",
+        "2026-12 전 세계 수출 재조회 · 플래시 메모리(NAND/NOR) (HS 8542321030)",
+        "2026-12 전 세계 수출 재조회 · 인쇄회로기판(기판 프록시) (HS 8534002000,8534009000)",
+        "2026-12 전 세계 수출 재조회 · MLCC (HS 8532240000)"
+      ],
       "missing_data": [
+        "semiconductor_exports",
+        "cosmetics_exports",
         "shipping_rates"
       ]
     },
@@ -2922,15 +2939,15 @@
     {
       "agent": "news_disclosure",
       "status": "pass",
-      "as_of": "20261231",
+      "as_of": "2027-01-01T01:00:02+00:00",
       "summary": "관심종목 공시·뉴스 70건을 확인했습니다. 현재는 제목 기반 분류입니다.",
       "verdict": "뉴스 개수가 아니라 공시 원문에서 이익·현금흐름·지배구조 변화가 있는지 확인합니다.",
       "what_changed": [
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
         "삼성전자: 임원ㆍ주요주주특정증권등소유상황보고서",
-        "SK하이닉스: 유형자산취득결정              ",
-        "SK하이닉스: 임원ㆍ주요주주특정증권등소유상황보고서"
+        "셀트리온: 임원ㆍ주요주주특정증권등소유상황보고서",
+        "셀트리온: 임원ㆍ주요주주특정증권등소유상황보고서"
       ],
       "confirm": [
         "상위 후보 관련 공시 원문에서 금액·기간·상대방·실적 영향을 확인"
@@ -2970,9 +2987,9 @@
       "summary": "관심종목 후보 5개와 KRX 전 종목 20일 모멘텀 후보 5개를 선별했습니다. 매수 추천은 아닙니다.",
       "verdict": "오늘의 리서치 순서는 셀트리온 → 두산에너빌리티 → 포스코홀딩스입니다.",
       "what_changed": [
-        "셀트리온 · WHY 20일 상승, 60일 상승, 52주 고점 5% 이내, 최근 뉴스 15건, 영업이익 전년비 증가, DART 임원ㆍ주요주주특정증권등소유상황보고서 · KILL 20일 모멘텀이 음수로 전환되고 다음 공시에서 영업이익 개선이 확인되지 않으면 탈락",
-        "두산에너빌리티 · WHY 20일 상승, 최근 뉴스 3건, 영업이익 전년비 증가, DART 단일판매ㆍ공급계약체결 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
-        "포스코홀딩스 · WHY 20일 상승, 최근 뉴스 15건, 영업이익 전년비 증가, DART 자기주식취득결과보고서 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락"
+        "셀트리온 · WHY 20일 상승, 60일 상승, 52주 고점 5% 이내, 최근 뉴스 27건, 영업이익 전년비 증가, DART 임원ㆍ주요주주특정증권등소유상황보고서 · KILL 20일 모멘텀이 음수로 전환되고 다음 공시에서 영업이익 개선이 확인되지 않으면 탈락",
+        "두산에너빌리티 · WHY 20일 상승, 최근 뉴스 6건, 영업이익 전년비 증가, DART 단일판매ㆍ공급계약체결 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락",
+        "포스코홀딩스 · WHY 20일 상승, 최근 뉴스 2건, 영업이익 전년비 증가, DART 자기주식취득결과보고서 · KILL 20일 연환산 변동성이 40% 이상이라 진입 가격·손절 기준 없이는 탈락"
       ],
       "confirm": [
         "수급·공시·실적·가격 중 최소 세 가지가 같은 방향인지 확인"
